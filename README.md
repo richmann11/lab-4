@@ -46,7 +46,7 @@ It is part of **NUST WAD621S Lab 4** and demonstrates HTML, CSS, and JavaScript 
 - Repository initialized with Git  
 - At least 5 commits with meaningful messages  
 - GitHub repo link included here:  
-  👉 [GitHub Repository](https://github.com/<your-username>/<repo-name>)  
+  👉 [GitHub Repository](https://github.com/richmann11/lab-4)  
 
 ---
 
